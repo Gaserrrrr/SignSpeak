@@ -1,0 +1,22 @@
+# Python / environment
+venv/
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+
+# Backups and old experiments
+final_backup_*/
+*backup*
+dataset/*before_round*.csv
+ml/models/signspeak_model_v*.joblib
+ml/models/confusion_matrix.png
+
+# Local session logs (created by the app)
+database/*.csv
+
+# Third-party MediaPipe model, downloaded separately (see README)
+vision/models/hand_landmarker.task
+
+# Misc
+project_files.txt
